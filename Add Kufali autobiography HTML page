@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kufali – Phenomenal Autobiography</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+            background-color: #f0f2f5;
+            color: #333;
+            line-height: 1.8;
+            padding: 20px;
+        }
+        .container {
+            max-width: 900px;
+            margin: auto;
+            background: #fff;
+            border-radius: 12px;
+            padding: 30px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+        }
+        h1 {
+            text-align: center;
+            color: #ff4c4c;
+            margin-bottom: 20px;
+        }
+        h2 {
+            color: #222;
+            margin-top: 30px;
+            border-bottom: 2px solid #ff4c4c;
+            display: inline-block;
+            padding-bottom: 5px;
+        }
+        img {
+            max-width: 100%;
+            border-radius: 10px;
+            margin: 20px 0;
+        }
+        ul {
+            margin-left: 20px;
+        }
+        blockquote {
+            font-style: italic;
+            color: #555;
+            margin: 20px 0;
+            border-left: 4px solid #ff4c4c;
+            padding-left: 10px;
+        }
+        @media(max-width:600px){
+            .container { padding: 15px; }
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+
+    <h1>🎤 Kufali – Phenomenal Autobiography</h1>
+
+    <p>Kufali Linus Etim, known professionally as <strong>Kufali</strong> or <strong>Phenomenal</strong>, was born on 24 March 2000 in Akwa Ibom State, Nigeria. He hails from Ibesikpo Asutan local government area. From an early age, music was a central part of his life, influenced by popular Nigerian artists such as Wizkid, Phyno, and Iyanya.</p>
+
+    <p>In 2014, Kufali began his musical journey as a rapper on <strong>Audiomack</strong>, releasing freestyles and mixes that showcased his emerging talent. His dedication and passion for music quickly caught the attention of fans and fellow musicians alike.</p>
+
+    <blockquote>"Music has always been my way to connect with the world and express my true self."</blockquote>
+
+    <h2>Career Highlights</h2>
+    <p>In November 2022, Kufali released his debut studio album, <strong>Phenomenal Vibez</strong>, marking a milestone in his musical career. His first single, <strong>True Love</strong>, introduced him to a broader audience and demonstrated his versatile style, blending <strong>Afropop rhythms</strong> with rap.</p>
+
+    <h3>Notable Songs</h3>
+    <ul>
+        <li>Story</li>
+        <li>Jogodo</li>
+        <li>Selense</li>
+        <li>True Love</li>
+    </ul>
+
+    <h2>Personal Life</h2>
+    <p>Kufali comes from a close-knit family. His parents, Mr. Linus Etim Umoh and Mfon Linus Etim, supported his passion for music from an early age. He is engaged to Miracle Onye, and his loyal fan base proudly calls themselves <strong>The Phenomenal's 🌎</strong>.</p>
+
+    <h2>Style & Influence</h2>
+    <p>Kufali’s music blends contemporary Afropop with rap, drawing from both traditional Nigerian sounds and modern African music trends. He continues to evolve as an artist while staying true to his roots and connecting with fans worldwide.</p>
+
+    <h2>Summary</h2>
+    <ul>
+        <li><strong>Full Name:</strong> Kufali Linus Etim</li>
+        <li><strong>Stage Name:</strong> Kufali, Phenomenal</li>
+        <li><strong>Date of Birth:</strong> 24 March 2000</li>
+        <li><strong>Origin:</strong> Akwa Ibom State, Nigeria</li>
+        <li><strong>Religion:</strong> Christianity</li>
+        <li><strong>Parents:</strong> Mr. Linus Etim Umoh, Mfon Linus Etim</li>
+        <li><strong>Fiancee:</strong> Miracle Onye</li>
+        <li><strong>Fan Base:</strong> The Phenomenal's 🌎</li>
+        <li><strong>Genre:</strong> Afropop</li>
+        <li><strong>Albums:</strong> Phenomenal Vibez</li>
+        <li><strong>Songs:</strong> Story, Jogodo, Selense, True Love</li>
+    </ul>
+
+</div>
+
+</body>
+</html>
